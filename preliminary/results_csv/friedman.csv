@@ -1,0 +1,7 @@
+setting,k,n_datasets,chi2,p,models
+A_g0.0_n0_i0,4,12,3.957983193277322,0.2660370756064034,cblof ecod iforest pca
+A_g0.01_n0_i0,5,12,29.133333333333326,7.344676516272206e-06,catboost logreg rf xgbod xgboost
+A_g0.05_n0_i0,5,12,16.799999999999983,0.0021137528472811905,catboost logreg rf xgbod xgboost
+A_g0.1_n0_i0,5,12,12.400000000000006,0.014611900581329256,catboost logreg rf xgbod xgboost
+B_g0.1_n0.2_i0,4,12,1.3000000000000114,0.7291330762712454,logreg rf xgbod xgboost
+C_gNone_n0_i0.5,5,12,26.066666666666663,3.068005216071118e-05,ecod iforest rf xgbod xgboost

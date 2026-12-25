@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+satimage-2,A,dif,unsupervised,0.0,0,0.0,0,0.0,100,0,0.6738099242654405,0.9958471760797342,0.5714285714285714,0.23863636363636365,0.6923076923076923,13.039549386999965,ok

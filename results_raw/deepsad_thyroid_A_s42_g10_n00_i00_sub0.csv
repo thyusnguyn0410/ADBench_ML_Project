@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+thyroid,A,deepsad,semi_supervised,0.1,7,0.0,0,0.0,42,0,0.41112595060632806,0.8531314699792961,0.42857142857142855,0.22807017543859648,0.24806201550387597,5.7770695799999885,ok

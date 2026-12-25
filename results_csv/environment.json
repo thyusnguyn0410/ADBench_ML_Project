@@ -1,0 +1,15 @@
+{
+  "python": "3.14.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "adbench_commit": "3dac8221081e190f157d78e93bfa8867f90d0965",
+  "subsample_size": 50000,
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "pyod": "3.6.10",
+  "deepod": null,
+  "torch": null,
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10"
+}

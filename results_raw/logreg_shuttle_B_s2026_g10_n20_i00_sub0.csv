@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+shuttle,B,logreg,supervised,0.1,246,0.2,50,0.0,2026,0,0.9780825997140985,0.9888754114827084,0.9620132953466287,1.0,0.5334261838440112,0.06204420002177358,ok

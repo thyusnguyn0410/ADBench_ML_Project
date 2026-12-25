@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+pendigits,B,devnet,semi_supervised,0.1,11,0.2,3,0.0,2026,0,0.9285619230291242,0.995383380168607,0.8723404255319149,0.4230769230769231,0.08163265306122448,8.902309908999996,ok

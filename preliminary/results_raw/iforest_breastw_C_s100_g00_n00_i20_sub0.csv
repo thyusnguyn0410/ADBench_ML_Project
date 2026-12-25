@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+breastw,C,iforest,unsupervised,0.0,0,0.0,0,0.2,100,0,0.9562109457945052,0.9826649958228906,0.9305555555555556,1.0,0.9379310344827586,0.10493941300001097,ok

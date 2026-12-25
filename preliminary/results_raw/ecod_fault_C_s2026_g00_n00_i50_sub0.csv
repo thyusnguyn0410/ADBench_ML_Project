@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+fault,C,ecod,unsupervised,0.0,0,0.0,0,0.5,2026,0,0.31802840541221516,0.4524050830279879,0.30198019801980197,0.3,0.3261390887290168,0.022640711000008196,ok

@@ -1,0 +1,13 @@
+.venv/
+.venv_deepod/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.tmp
+*.part
+*.zip
+.DS_Store
+results_raw_dup_backup/
+results_raw/ext_cache/
+data/*.npz
+models_xai/

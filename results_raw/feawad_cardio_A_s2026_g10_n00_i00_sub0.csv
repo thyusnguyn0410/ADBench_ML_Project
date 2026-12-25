@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+cardio,A,feawad,semi_supervised,0.1,13,0.0,0,0.0,2026,0,0.5701107649451072,0.7820887589689078,0.5283018867924528,0.7857142857142857,0.1724137931034483,0.24914566500001456,ok

@@ -1,0 +1,7 @@
+setting,k,n_datasets,chi2,p,models
+A_g0.0_n0_i0,5,12,3.8326359832635943,0.42912967508550826,cblof dif ecod iforest pca
+A_g0.01_n0_i0,8,12,48.05555555555554,3.472667173544212e-08,catboost deepsad devnet feawad logreg rf xgbod xgboost
+A_g0.05_n0_i0,8,12,39.47666335650447,1.58499755763301e-06,catboost deepsad devnet feawad logreg rf xgbod xgboost
+A_g0.1_n0_i0,8,12,24.211519364448858,0.00104579005209506,catboost deepsad devnet feawad logreg rf xgbod xgboost
+B_g0.1_n0.2_i0,6,12,14.476190476190482,0.012851425797606847,deepsad devnet logreg rf xgbod xgboost
+C_gNone_n0_i0.5,6,12,35.28571428571428,1.3194643007358987e-06,deepsad ecod iforest rf xgbod xgboost

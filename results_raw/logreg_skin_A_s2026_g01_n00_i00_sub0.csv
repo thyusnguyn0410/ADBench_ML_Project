@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+skin,A,logreg,supervised,0.01,357,0.0,0,0.0,2026,0,0.6331542694290575,0.9446288777528175,0.7757897496395334,0.2532644178454842,0.8532776466315598,0.13853529992047697,ok

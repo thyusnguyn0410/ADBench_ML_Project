@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+satellite,A,pca,unsupervised,0.0,0,0.0,0,0.0,100,0,0.5634101634567278,0.5720936864553886,0.44844517184942717,0.9896907216494846,0.4495726495726496,0.017408499959856272,ok

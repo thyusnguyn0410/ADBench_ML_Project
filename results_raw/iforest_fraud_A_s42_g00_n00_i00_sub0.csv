@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+fraud,A,iforest,unsupervised,0.0,0,0.0,0,0.0,42,0,0.1913577976857778,0.9463267388380232,0.28378378378378377,0.02808331383103206,0.2937062937062937,5.134178800042719,ok

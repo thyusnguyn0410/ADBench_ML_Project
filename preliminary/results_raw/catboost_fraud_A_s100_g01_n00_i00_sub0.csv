@@ -1,0 +1,2 @@
+dataset,scenario,model,family,label_ratio,n_labeled,noise_rate,n_swapped,irr_feat_ratio,seed,is_subsampled,auc_pr,auc_roc,r_precision,precision_at_5pct,f1,runtime_sec,status
+fraud,A,catboost,supervised,0.01,4,0.0,0,0.0,100,0,0.5172666212120045,0.8744369303355762,0.5337837837837838,0.026211092908963257,0.0,8.210735644999886,ok
